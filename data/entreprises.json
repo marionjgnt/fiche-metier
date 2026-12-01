@@ -1,8 +1,8 @@
 {
- "date": "2026-11-27T14:38:28+00:00",
+ "date": "2026-12-01T23:27:11+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 70.21Z, 73.20Z, 47.91B",
- "exclus_opposition": 457,
+ "exclus_opposition": 456,
  "entreprises": [
   {
    "siren": "378709182",
@@ -1537,6 +1537,19 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2003-01-22"
+  },
+  {
+   "siren": "993709377",
+   "nom": "ANAELLE ROUGIER (MYTHANORA)",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "ORCET",
+   "code_postal": "63670",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": null,
+   "date_creation": "2025-11-10"
   },
   {
    "siren": "924150006",
