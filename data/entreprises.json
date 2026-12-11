@@ -1,8 +1,8 @@
 {
- "date": "2026-12-08T16:11:04+00:00",
+ "date": "2026-12-11T21:40:34+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 70.21Z, 73.20Z, 47.91B",
- "exclus_opposition": 465,
+ "exclus_opposition": 463,
  "entreprises": [
   {
    "siren": "378709182",
@@ -3554,6 +3554,19 @@
    "date_creation": "2023-01-02"
   },
   {
+   "siren": "790447437",
+   "nom": "FRANCOISE GOSSE",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "CULHAT",
+   "code_postal": "63350",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": "PME",
+   "date_creation": "2013-01-08"
+  },
+  {
    "siren": "514602804",
    "nom": "FREDERIC CAPMARTIN",
    "naf": "70.21Z",
@@ -4971,19 +4984,6 @@
    "date_creation": "2017-03-08"
   },
   {
-   "siren": "947583712",
-   "nom": "LEA GVOZDEN (LG DIGITAL)",
-   "naf": "70.21Z",
-   "naf_libelle": "Conseil en relations publiques et communication",
-   "commune": "VOLLORE-VILLE",
-   "code_postal": "63120",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2022-11-09"
-  },
-  {
    "siren": "920949237",
    "nom": "LEA LE PERSON (LE PERSON) (LES MERVEILLE DE LA FRIPERIE)",
    "naf": "47.91B",
@@ -6061,6 +6061,19 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": null,
    "date_creation": "2026-02-13"
+  },
+  {
+   "siren": "910193812",
+   "nom": "MLLIKE",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "CLERMONT-FERRAND",
+   "code_postal": "63100",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": "PME",
+   "date_creation": "2022-03-01"
   },
   {
    "siren": "490858057",

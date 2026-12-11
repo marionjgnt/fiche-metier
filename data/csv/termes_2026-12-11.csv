@@ -1,0 +1,43 @@
+date_releve,terme,categorie,nombre_offres,part_des_offres_pct,vu_en_formation
+2026-12-11,Reporting / KPI,Compétences métier,84,51.9,non
+2026-12-11,Gestion de projet / coordination,Compétences métier,83,51.2,non
+2026-12-11,Création de contenu / rédaction,Réseaux sociaux et contenu,74,45.7,non
+2026-12-11,Études de marché / veille,Compétences métier,72,44.4,non
+2026-12-11,Réseaux sociaux,Réseaux sociaux et contenu,71,43.8,non
+2026-12-11,Relation agences / prestataires,Compétences métier,69,42.6,non
+2026-12-11,Acquisition / génération de leads,Acquisition et publicité,61,37.7,non
+2026-12-11,Événementiel / salons,Compétences métier,60,37.0,non
+2026-12-11,Vidéo / montage,Réseaux sociaux et contenu,60,37.0,non
+2026-12-11,Fidélisation / marketing client,"CRM, emailing et automation",59,36.4,non
+2026-12-11,SEO / référencement naturel,"Site, e-commerce et SEO",53,32.7,non
+2026-12-11,"Excel (TCD, analyse)",Data et mesure,52,32.1,non
+2026-12-11,Emailing / newsletters,"CRM, emailing et automation",52,32.1,non
+2026-12-11,Plan marketing / stratégie,Compétences métier,45,27.8,non
+2026-12-11,Trade marketing / animation commerciale,Compétences métier,44,27.2,non
+2026-12-11,IA / IA générative,IA et automatisation,42,25.9,oui
+2026-12-11,ROI / budget / ROAS,Data et mesure,41,25.3,non
+2026-12-11,Anglais,Compétences métier,40,24.7,non
+2026-12-11,"CRM (HubSpot, Salesforce…)","CRM, emailing et automation",37,22.8,non
+2026-12-11,Google Analytics / GA4,Data et mesure,33,20.4,non
+2026-12-11,Print / PLV / supports,Compétences métier,33,20.4,non
+2026-12-11,Google Ads / SEA,Acquisition et publicité,31,19.1,non
+2026-12-11,Canva,Réseaux sociaux et contenu,30,18.5,oui
+2026-12-11,"Suite Adobe (Photoshop, InDesign…)",Réseaux sociaux et contenu,28,17.3,non
+2026-12-11,WordPress / CMS,"Site, e-commerce et SEO",26,16.0,non
+2026-12-11,Marque / branding,Compétences métier,26,16.0,non
+2026-12-11,UX / ergonomie web,"Site, e-commerce et SEO",25,15.4,non
+2026-12-11,Shopify / PrestaShop / e-commerce,"Site, e-commerce et SEO",23,14.2,non
+2026-12-11,A/B test / optimisation de la conversion,Data et mesure,22,13.6,non
+2026-12-11,Looker Studio / Power BI / dashboards,Data et mesure,20,12.3,non
+2026-12-11,Marketing automation,"CRM, emailing et automation",19,11.7,non
+2026-12-11,"Meta Ads (Facebook, Instagram)",Acquisition et publicité,17,10.5,non
+2026-12-11,Google Tag Manager / tracking,Data et mesure,9,5.6,non
+2026-12-11,SMS / notifications,"CRM, emailing et automation",9,5.6,non
+2026-12-11,Influence / UGC,Réseaux sociaux et contenu,8,4.9,non
+2026-12-11,HTML / CSS,"Site, e-commerce et SEO",6,3.7,non
+2026-12-11,ChatGPT et outils d'IA,IA et automatisation,5,3.1,oui
+2026-12-11,Affiliation / partenariats,Acquisition et publicité,5,3.1,non
+2026-12-11,Display / programmatique / retargeting,Acquisition et publicité,4,2.5,non
+2026-12-11,LinkedIn Ads / TikTok Ads,Acquisition et publicité,4,2.5,non
+2026-12-11,Automatisation / no-code,IA et automatisation,2,1.2,non
+2026-12-11,GitHub / Git,"Site, e-commerce et SEO",1,0.6,oui
