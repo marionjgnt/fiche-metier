@@ -1,8 +1,8 @@
 {
- "date": "2026-12-11T21:40:34+00:00",
+ "date": "2026-12-16T00:54:41+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 70.21Z, 73.20Z, 47.91B",
- "exclus_opposition": 463,
+ "exclus_opposition": 466,
  "entreprises": [
   {
    "siren": "378709182",
@@ -1344,6 +1344,19 @@
    "date_creation": "2022-02-01"
   },
   {
+   "siren": "534509013",
+   "nom": "ALEXANDRA DJEBABLI (CLEMENT)",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "PARIS",
+   "code_postal": "75008",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": null,
+   "date_creation": "2011-10-01"
+  },
+  {
    "siren": "533027066",
    "nom": "ALEXANDRE MONTENON",
    "naf": "70.21Z",
@@ -1589,19 +1602,6 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": null,
    "date_creation": "2025-02-27"
-  },
-  {
-   "siren": "938024544",
-   "nom": "ANGELIQUE BOUILLOT (VEY)",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "SAINT-ANDRE-LE-COQ",
-   "code_postal": "63310",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2024-11-29"
   },
   {
    "siren": "980950448",
@@ -3552,19 +3552,6 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2023-01-02"
-  },
-  {
-   "siren": "790447437",
-   "nom": "FRANCOISE GOSSE",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "CULHAT",
-   "code_postal": "63350",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2013-01-08"
   },
   {
    "siren": "514602804",
@@ -5751,19 +5738,6 @@
    "date_creation": "2026-10-27"
   },
   {
-   "siren": "795199959",
-   "nom": "MARTIN BENOIT HUGUES PIERRE",
-   "naf": "70.21Z",
-   "naf_libelle": "Conseil en relations publiques et communication",
-   "commune": "CLERMONT-FERRAND",
-   "code_postal": "63000",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2013-09-25"
-  },
-  {
    "siren": "323494849",
    "nom": "MARTINE GENESTIER",
    "naf": "47.91B",
@@ -6061,19 +6035,6 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": null,
    "date_creation": "2026-02-13"
-  },
-  {
-   "siren": "910193812",
-   "nom": "MLLIKE",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "CLERMONT-FERRAND",
-   "code_postal": "63100",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2022-03-01"
   },
   {
    "siren": "490858057",
