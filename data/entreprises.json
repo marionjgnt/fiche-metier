@@ -1,8 +1,8 @@
 {
- "date": "2026-12-16T00:54:41+00:00",
+ "date": "2026-12-18T10:55:49+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 70.21Z, 73.20Z, 47.91B",
- "exclus_opposition": 466,
+ "exclus_opposition": 465,
  "entreprises": [
   {
    "siren": "378709182",
@@ -3099,6 +3099,19 @@
    "date_creation": "2000-04-01"
   },
   {
+   "siren": "533415188",
+   "nom": "ELODIE SCHWEITZER (GULDNER) (LING LING D'AMOUR)",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "ORLEAT",
+   "code_postal": "63190",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": "PME",
+   "date_creation": "2011-06-15"
+  },
+  {
    "siren": "798199816",
    "nom": "ELSA HELIOT",
    "naf": "70.21Z",
@@ -3970,19 +3983,6 @@
    "date_creation": "2005-10-10"
   },
   {
-   "siren": "907926398",
-   "nom": "INES BOUSQUET (INES BOUSQUET)",
-   "naf": "70.21Z",
-   "naf_libelle": "Conseil en relations publiques et communication",
-   "commune": "CLERMONT-FERRAND",
-   "code_postal": "63000",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2021-11-22"
-  },
-  {
    "siren": "898006895",
    "nom": "INES CHAFIK",
    "naf": "47.91B",
@@ -4345,6 +4345,19 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2023-02-24"
+  },
+  {
+   "siren": "533574802",
+   "nom": "JOSEPH ZAHRAOUI",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "CLERMONT-FERRAND",
+   "code_postal": "63000",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": "PME",
+   "date_creation": "2011-07-01"
   },
   {
    "siren": "333403749",
