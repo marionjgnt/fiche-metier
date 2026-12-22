@@ -1,8 +1,8 @@
 {
- "date": "2026-12-18T10:55:49+00:00",
+ "date": "2026-12-22T12:23:41+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 70.21Z, 73.20Z, 47.91B",
- "exclus_opposition": 465,
+ "exclus_opposition": 463,
  "entreprises": [
   {
    "siren": "378709182",
@@ -1019,6 +1019,19 @@
    "date_creation": "2021-06-30"
   },
   {
+   "siren": "753097468",
+   "nom": "SAS SAVIGNAT",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "VIC-LE-COMTE",
+   "code_postal": "63270",
+   "effectif_libelle": "1 à 2",
+   "effectif_rang": 1,
+   "effectif_groupe": "1 à 9",
+   "categorie": "PME",
+   "date_creation": "2012-09-01"
+  },
+  {
    "siren": "949946289",
    "nom": "SAYLESS",
    "naf": "70.21Z",
@@ -1602,6 +1615,19 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": null,
    "date_creation": "2025-02-27"
+  },
+  {
+   "siren": "750980773",
+   "nom": "ANGELE ART S",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "LES MARTRES-DE-VEYRE",
+   "code_postal": "63730",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": "PME",
+   "date_creation": "2012-04-15"
   },
   {
    "siren": "980950448",
@@ -3099,19 +3125,6 @@
    "date_creation": "2000-04-01"
   },
   {
-   "siren": "533415188",
-   "nom": "ELODIE SCHWEITZER (GULDNER) (LING LING D'AMOUR)",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "ORLEAT",
-   "code_postal": "63190",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2011-06-15"
-  },
-  {
    "siren": "798199816",
    "nom": "ELSA HELIOT",
    "naf": "70.21Z",
@@ -4345,19 +4358,6 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2023-02-24"
-  },
-  {
-   "siren": "533574802",
-   "nom": "JOSEPH ZAHRAOUI",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "CLERMONT-FERRAND",
-   "code_postal": "63000",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2011-07-01"
   },
   {
    "siren": "333403749",
@@ -6700,6 +6700,19 @@
    "date_creation": "1983-01-15"
   },
   {
+   "siren": "422971374",
+   "nom": "PHILIPPE MEKRABECH",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "COMBRONDE",
+   "code_postal": "63460",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": "PME",
+   "date_creation": "1999-05-12"
+  },
+  {
    "siren": "813094257",
    "nom": "PHILIPPE REGE (L'AUTRE COTE)",
    "naf": "47.91B",
@@ -8011,6 +8024,19 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2018-03-30"
+  },
+  {
+   "siren": "134368786",
+   "nom": "UNNIC RASOLOARINJARA (AVG)",
+   "naf": "70.21Z",
+   "naf_libelle": "Conseil en relations publiques et communication",
+   "commune": "CLERMONT-FERRAND",
+   "code_postal": "63100",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": null,
+   "date_creation": "2026-12-17"
   },
   {
    "siren": "342085578",

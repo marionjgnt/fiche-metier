@@ -13,7 +13,7 @@
      "casse": true
     }
    ],
-   "pct": 19.5
+   "pct": 21.0
   },
   {
    "terme": "Meta Ads (Facebook, Instagram)",
@@ -24,7 +24,7 @@
      "casse": false
     }
    ],
-   "pct": 11.4
+   "pct": 14.5
   },
   {
    "terme": "LinkedIn Ads / TikTok Ads",
@@ -35,7 +35,7 @@
      "casse": false
     }
    ],
-   "pct": 2.0
+   "pct": 2.2
   },
   {
    "terme": "Display / programmatique / retargeting",
@@ -46,7 +46,7 @@
      "casse": false
     }
    ],
-   "pct": 2.7
+   "pct": 3.6
   },
   {
    "terme": "Affiliation / partenariats",
@@ -57,7 +57,7 @@
      "casse": false
     }
    ],
-   "pct": 5.4
+   "pct": 5.1
   },
   {
    "terme": "Acquisition / génération de leads",
@@ -68,7 +68,7 @@
      "casse": false
     }
    ],
-   "pct": 41.6
+   "pct": 44.2
   },
   {
    "terme": "Google Analytics / GA4",
@@ -79,7 +79,7 @@
      "casse": false
     }
    ],
-   "pct": 18.1
+   "pct": 19.6
   },
   {
    "terme": "Google Tag Manager / tracking",
@@ -90,7 +90,7 @@
      "casse": false
     }
    ],
-   "pct": 6.0
+   "pct": 8.0
   },
   {
    "terme": "Looker Studio / Power BI / dashboards",
@@ -101,7 +101,7 @@
      "casse": false
     }
    ],
-   "pct": 12.8
+   "pct": 11.6
   },
   {
    "terme": "Excel (TCD, analyse)",
@@ -112,7 +112,7 @@
      "casse": false
     }
    ],
-   "pct": 34.2
+   "pct": 37.0
   },
   {
    "terme": "A/B test / optimisation de la conversion",
@@ -123,7 +123,7 @@
      "casse": false
     }
    ],
-   "pct": 12.1
+   "pct": 16.7
   },
   {
    "terme": "ROI / budget / ROAS",
@@ -134,7 +134,7 @@
      "casse": false
     }
    ],
-   "pct": 26.8
+   "pct": 29.0
   },
   {
    "terme": "CRM (HubSpot, Salesforce…)",
@@ -145,7 +145,7 @@
      "casse": false
     }
    ],
-   "pct": 19.5
+   "pct": 22.5
   },
   {
    "terme": "Emailing / newsletters",
@@ -156,7 +156,7 @@
      "casse": false
     }
    ],
-   "pct": 30.9
+   "pct": 32.6
   },
   {
    "terme": "Marketing automation",
@@ -167,7 +167,7 @@
      "casse": false
     }
    ],
-   "pct": 10.1
+   "pct": 13.0
   },
   {
    "terme": "Fidélisation / marketing client",
@@ -178,7 +178,7 @@
      "casse": false
     }
    ],
-   "pct": 34.9
+   "pct": 38.4
   },
   {
    "terme": "SMS / notifications",
@@ -189,7 +189,7 @@
      "casse": false
     }
    ],
-   "pct": 6.0
+   "pct": 5.8
   },
   {
    "terme": "SEO / référencement naturel",
@@ -204,7 +204,7 @@
      "casse": false
     }
    ],
-   "pct": 30.9
+   "pct": 31.2
   },
   {
    "terme": "WordPress / CMS",
@@ -215,7 +215,7 @@
      "casse": false
     }
    ],
-   "pct": 16.1
+   "pct": 17.4
   },
   {
    "terme": "Shopify / PrestaShop / e-commerce",
@@ -226,7 +226,7 @@
      "casse": false
     }
    ],
-   "pct": 13.4
+   "pct": 16.7
   },
   {
    "terme": "UX / ergonomie web",
@@ -237,7 +237,7 @@
      "casse": false
     }
    ],
-   "pct": 14.8
+   "pct": 17.4
   },
   {
    "terme": "HTML / CSS",
@@ -248,7 +248,7 @@
      "casse": false
     }
    ],
-   "pct": 2.0
+   "pct": 2.2
   },
   {
    "terme": "GitHub / Git",
@@ -270,7 +270,7 @@
      "casse": false
     }
    ],
-   "pct": 45.0
+   "pct": 52.2
   },
   {
    "terme": "Création de contenu / rédaction",
@@ -281,7 +281,7 @@
      "casse": false
     }
    ],
-   "pct": 43.0
+   "pct": 44.2
   },
   {
    "terme": "Canva",
@@ -292,7 +292,7 @@
      "casse": false
     }
    ],
-   "pct": 14.1
+   "pct": 15.2
   },
   {
    "terme": "Suite Adobe (Photoshop, InDesign…)",
@@ -303,7 +303,7 @@
      "casse": false
     }
    ],
-   "pct": 16.8
+   "pct": 17.4
   },
   {
    "terme": "Vidéo / montage",
@@ -314,7 +314,7 @@
      "casse": false
     }
    ],
-   "pct": 40.9
+   "pct": 44.2
   },
   {
    "terme": "Influence / UGC",
@@ -325,7 +325,7 @@
      "casse": false
     }
    ],
-   "pct": 6.0
+   "pct": 4.3
   },
   {
    "terme": "IA / IA générative",
@@ -340,7 +340,7 @@
      "casse": false
     }
    ],
-   "pct": 22.8
+   "pct": 23.9
   },
   {
    "terme": "ChatGPT et outils d'IA",
@@ -351,7 +351,7 @@
      "casse": false
     }
    ],
-   "pct": 2.7
+   "pct": 2.9
   },
   {
    "terme": "Automatisation / no-code",
@@ -373,7 +373,7 @@
      "casse": false
     }
    ],
-   "pct": 36.2
+   "pct": 41.3
   },
   {
    "terme": "Print / PLV / supports",
@@ -384,7 +384,7 @@
      "casse": false
     }
    ],
-   "pct": 21.5
+   "pct": 23.9
   },
   {
    "terme": "Trade marketing / animation commerciale",
@@ -395,7 +395,7 @@
      "casse": false
     }
    ],
-   "pct": 28.9
+   "pct": 31.9
   },
   {
    "terme": "Plan marketing / stratégie",
@@ -406,7 +406,7 @@
      "casse": false
     }
    ],
-   "pct": 33.6
+   "pct": 37.0
   },
   {
    "terme": "Études de marché / veille",
@@ -417,7 +417,7 @@
      "casse": false
     }
    ],
-   "pct": 44.3
+   "pct": 45.7
   },
   {
    "terme": "Reporting / KPI",
@@ -428,7 +428,7 @@
      "casse": false
     }
    ],
-   "pct": 56.4
+   "pct": 57.2
   },
   {
    "terme": "Gestion de projet / coordination",
@@ -439,7 +439,7 @@
      "casse": false
     }
    ],
-   "pct": 53.0
+   "pct": 46.4
   },
   {
    "terme": "Relation agences / prestataires",
@@ -450,7 +450,7 @@
      "casse": false
     }
    ],
-   "pct": 45.6
+   "pct": 43.5
   },
   {
    "terme": "Marque / branding",
@@ -461,7 +461,7 @@
      "casse": false
     }
    ],
-   "pct": 14.1
+   "pct": 16.7
   },
   {
    "terme": "Anglais",
@@ -472,7 +472,7 @@
      "casse": false
     }
    ],
-   "pct": 27.5
+   "pct": 26.1
   }
  ],
  "formation": [
