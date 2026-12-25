@@ -1,8 +1,8 @@
 {
- "date": "2026-12-22T12:23:41+00:00",
+ "date": "2026-12-25T11:54:58+00:00",
  "source": "API Recherche d'entreprises (data.gouv.fr) — base Sirene",
  "filtre": "département 63, établissements actifs, codes NAF 73.11Z, 70.21Z, 73.20Z, 47.91B",
- "exclus_opposition": 463,
+ "exclus_opposition": 468,
  "entreprises": [
   {
    "siren": "378709182",
@@ -1019,19 +1019,6 @@
    "date_creation": "2021-06-30"
   },
   {
-   "siren": "753097468",
-   "nom": "SAS SAVIGNAT",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "VIC-LE-COMTE",
-   "code_postal": "63270",
-   "effectif_libelle": "1 à 2",
-   "effectif_rang": 1,
-   "effectif_groupe": "1 à 9",
-   "categorie": "PME",
-   "date_creation": "2012-09-01"
-  },
-  {
    "siren": "949946289",
    "nom": "SAYLESS",
    "naf": "70.21Z",
@@ -1617,19 +1604,6 @@
    "date_creation": "2025-02-27"
   },
   {
-   "siren": "750980773",
-   "nom": "ANGELE ART S",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "LES MARTRES-DE-VEYRE",
-   "code_postal": "63730",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2012-04-15"
-  },
-  {
    "siren": "980950448",
    "nom": "ANGELIQUE DE ARAUJO FERREIRA (FERREIRA)",
    "naf": "47.91B",
@@ -1875,6 +1849,19 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2022-03-25"
+  },
+  {
+   "siren": "538388596",
+   "nom": "ATEXYS",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "COURNON-D'AUVERGNE",
+   "code_postal": "63800",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": "PME",
+   "date_creation": "2011-12-12"
   },
   {
    "siren": "819966862",
@@ -4178,19 +4165,6 @@
    "date_creation": "2000-12-06"
   },
   {
-   "siren": "511531139",
-   "nom": "JEAN-MARIE GAQUERE",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "CHAMALIERES",
-   "code_postal": "63400",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2009-03-27"
-  },
-  {
    "siren": "979461662",
    "nom": "JEAN-PATRICK NIVART",
    "naf": "47.91B",
@@ -6141,19 +6115,6 @@
    "date_creation": "2023-03-01"
   },
   {
-   "siren": "804052132",
-   "nom": "NATHALIE EHRISMANN (ESSENCEBIO)",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "CUNLHAT",
-   "code_postal": "63590",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "2014-09-01"
-  },
-  {
    "siren": "843113283",
    "nom": "NATHALIE TIXIER",
    "naf": "70.21Z",
@@ -6698,19 +6659,6 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "1983-01-15"
-  },
-  {
-   "siren": "422971374",
-   "nom": "PHILIPPE MEKRABECH",
-   "naf": "47.91B",
-   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
-   "commune": "COMBRONDE",
-   "code_postal": "63460",
-   "effectif_libelle": "non renseigné",
-   "effectif_rang": 0,
-   "effectif_groupe": "0 salarié ou non renseigné",
-   "categorie": "PME",
-   "date_creation": "1999-05-12"
   },
   {
    "siren": "813094257",
@@ -7894,6 +7842,19 @@
    "effectif_groupe": "0 salarié ou non renseigné",
    "categorie": "PME",
    "date_creation": "2023-04-06"
+  },
+  {
+   "siren": "105715858",
+   "nom": "TOM COFFIN VEYRET (MAITRECOF1)",
+   "naf": "47.91B",
+   "naf_libelle": "Vente à distance sur catalogue spécialisé (e-commerce)",
+   "commune": "CLERMONT-FERRAND",
+   "code_postal": "63000",
+   "effectif_libelle": "non renseigné",
+   "effectif_rang": 0,
+   "effectif_groupe": "0 salarié ou non renseigné",
+   "categorie": null,
+   "date_creation": "2026-05-30"
   },
   {
    "siren": "914547179",
